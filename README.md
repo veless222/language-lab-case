@@ -2,7 +2,7 @@
 
 # Language Lab — обучение без смешивания двух правд
 
-Sanitized case study внутреннего контура **Language Lab** в Nordicore Agent:
+Sanitized case study внутреннего контура **Language Lab** в NORDCORE Agent:
 русский язык, буквица/образные модели, обучение SFT/LoRA, независимая оценка IAA
 и честный провенанс. **Кода, данных и весов модели здесь нет.**
 
@@ -111,12 +111,12 @@ Sanitized case study внутреннего контура **Language Lab** в N
 ## Статус
 
 **Private research / demo by request.**  
-Публично: только этот sanitized-кейс. Исходники Language Lab и Nordicore Agent
+Публично: только этот sanitized-кейс. Исходники Language Lab и NORDCORE Agent
 остаются private.
 
 ## Ссылки
 
-- [Nordicore Agent case](https://github.com/veless222/nordicore-agent-case)
+- [NORDCORE Agent case](https://github.com/veless222/nordicore-agent-case)
 - [Project Atlas](https://github.com/veless222/project-atlas)
 - [Сайт](https://veless222.github.io/)
 
