@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>NORDCORE Language Lab — как отличить языковую норму от интерпретации</title>
+<style>
+@page {size:1280px 820px;margin:0}
+* {box-sizing:border-box}
+body {margin:0;background:#cfd8da;color:#152f36;font:22px/1.42 "Liberation Sans",Arial,sans-serif}
+article {width:1280px;height:820px;margin:20px auto;background:#f6f7f3;position:relative;padding:46px 62px;break-after:page}
+article:last-of-type {break-after:auto}
+@media print {body {background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact} article {margin:0}}
+header,footer,.row {display:flex;justify-content:space-between;align-items:center}
+header,footer,.eyebrow {font-weight:bold;font-size:16px;letter-spacing:2px;text-transform:uppercase}
+header {color:#116964;border-bottom:1px solid #b5c8c8;padding-bottom:15px}
+footer {position:absolute;bottom:30px;left:62px;right:62px;border-top:1px solid #b5c8c8;padding-top:14px;color:#456266;font-size:14px}
+h1,h2,h3,p {margin:0}
+h1,h2 {line-height:1.04;letter-spacing:-1.6px}
+h1 {font-size:82px;margin:18px 0 32px}
+h2 {font-size:48px;margin:24px 0 28px}
+h3 {font-size:26px;margin:0 0 6px}
+code {font:0.91em "DejaVu Sans Mono",monospace;color:#09645b}
+.cover {padding:0;background:#08282d;color:#eef6f1}
+.hero {padding:52px 68px;height:640px;position:relative;background:radial-gradient(ellipse at 92% 20%,#19534e,transparent 58%),#08282d}
+.hero .brand {font:bold 26px "Liberation Sans",sans-serif;letter-spacing:4px;color:#a6f1ce}
+.hero .eyebrow {margin-top:103px;color:#a6f1ce}
+.hero p {font:42px/1.25 "Liberation Serif",Georgia,serif;width:730px}
+.hero .art {position:absolute;right:68px;top:97px;height:446px;width:400px;border:1px solid #699f90;
+ background:repeating-linear-gradient(90deg,transparent 0 99px,#699f9044 99px 100px),repeating-linear-gradient(transparent 0 110px,#699f9044 110px 111px)}
+.art i,.art b {position:absolute;font-family:"Liberation Serif",serif;font-weight:normal;line-height:1}
+.art i {right:22px;bottom:53px;color:#ffc676;font-size:268px}
+.art b {top:-2px;left:9px;font-size:345px;color:#acecca}
+.cover .row {position:absolute;left:68px;right:68px;bottom:53px;border-top:1px solid #508780;padding-top:30px;gap:75px}
+.cover .row p {width:48%;color:#bee0d9}
+.cover strong {color:#fff}
+.grid {display:grid;grid-template-columns:1fr 370px;gap:42px;align-items:center}
+figure {margin:0}
+figure img {width:100%;display:block;border-radius:8px}
+figcaption {font-size:17px;margin-top:12px;color:#456266}
+.note {border-left:4px solid #0e7e74;padding:10px 0 10px 18px;font-size:20px;background:#e6efeb}
+.stack {display:grid;gap:21px}
+.sub {font-size:20px}
+.arch {grid-template-columns:415px 1fr;gap:56px;align-items:start}
+.arch img {width:371px;margin:0 auto}
+.arch h2 {margin-top:8px}
+.arch .stack {gap:16px}
+.arch p {font-size:21px}
+.arch strong {color:#08665c}
+.final {grid-template-columns:690px 1fr}
+.final h3 {color:#09645b}
+.final .stack {gap:14px}
+.final p {font-size:21px}
+.caption {font-size:20px;border-top:1px solid #b5c8c8;margin-top:25px;padding-top:17px}
+</style>
+<article class="cover">
+  <div class="hero">
+    <div class="brand">NORDCORE</div>
+    <div class="eyebrow">Исследовательский кейс</div>
+    <h1>Language Lab</h1>
+    <p>Как отличить языковую норму<br>от авторской интерпретации</p>
+    <div class="art" aria-hidden="true"><b>А</b><i>а</i></div>
+  </div>
+  <div class="row"><p><strong>Для редактора</strong><br>Где искать пометку о происхождении ответа</p>
+    <p><strong>Для разработчика</strong><br>Как проверяют примеры перед принятием</p></div>
+</article>
+
+<article>
+  <header><span>NORDCORE · Language Lab</span><span>Интерфейс</span></header>
+  <h2>Что означает пометка рядом с ответом</h2>
+  <div class="grid">
+    <figure><img src="screens/word.png" alt="Разбор слова СЛОВО с меткой bukvitsa_interpretive"><figcaption>Скриншот демонстрационного стенда. Видны режим fallback и источник разбора.</figcaption></figure>
+    <div class="stack">
+      <section><h3>Пример «СЛОВО»</h3><p>Под полем ввода найдите метку <code>bukvitsa_interpretive</code>. Она обозначает образное прочтение через матрицу знаков.</p></section>
+      <section><h3>Языковая норма</h3><p>Для вопросов об орфографии и морфологии предусмотрен отдельный раздел <code>russian_normative</code>.</p></section>
+      <p class="note">По этому экрану нельзя установить происхождение слова или подтвердить правило правописания.</p>
+    </div>
+  </div>
+  <footer><span>Учебный пример · Экран демостенда</span><span>02 / 04</span></footer>
+</article>
+
+<article>
+  <header><span>NORDCORE · Language Lab</span><span>Архитектура</span></header>
+  <div class="grid arch" style="margin-top:31px">
+    <figure><img src="architecture.png" alt="Путь от корпуса через обучение и оценку к интерфейсу"><figcaption>Опубликованная схема эксперимента.</figcaption></figure>
+    <div>
+      <h2>Как проверяют материал</h2>
+      <div class="stack">
+        <p><strong>01 · Источник.</strong> Для карточек корпуса фиксируют происхождение, статус и результат проверки. Часть источников недоступна для независимой сверки.</p>
+        <p><strong>02 · Образец для сравнения.</strong> Эталонный ответ позволяет сопоставить результаты. Само совпадение с эталоном не доказывает достоверность утверждения.</p>
+        <p><strong>03 · Обучение.</strong> В эксперименте описаны подготовка примеров для обучения с учителем (SFT) и три адаптера LoRA с названиями CHAIN, ATTENTION и MEMORY.</p>
+        <p><strong>04 · Решение.</strong> Оценщики независимо проверяют ответы. На схеме κ ≥ 0,80 обозначает условие согласия, необходимое для принятия. Фактическое достижение порога здесь не подтверждается.</p>
+        <p class="note"><strong>Как читать числа.</strong> Объём экспорта указан для одного эксперимента. Для сравнения по ключевым словам использовано восемь запросов. Переносить результаты на другие задачи нельзя.</p>
+      </div>
+    </div>
+  </div>
+  <footer><span>Внутренний эксперимент · Публичное описание</span><span>03 / 04</span></footer>
+</article>
+
+<article>
+  <header><span>NORDCORE · Language Lab</span><span>Проверка источника</span></header>
+  <h2>Как проверить статус спорного примера</h2>
+  <div class="grid final">
+    <figure><img src="kolovrat-provenance.png" alt="Карточка примера с пометками modern_myth и draft"><figcaption>Карточка из репозитория. Подробное описание находится в docs/kolovrat.md.</figcaption></figure>
+    <div class="stack">
+      <section><h3>1. Найти объект</h3><p>Запись <code>symbol.kolovrat</code> описывает пример внутри Language Lab.</p></section>
+      <section><h3>2. Сверить категорию</h3><p>Метка <code>modern_myth</code> указывает на современную мифологию в классификации проекта.</p></section>
+      <section><h3>3. Проверить готовность</h3><p>Значение <code>draft</code> означает черновик. Карточка не подтверждает историческую преемственность символа.</p></section>
+    </div>
+  </div>
+  <p class="caption"><strong>Границы публикации.</strong> Кейс показывает работу с источниками. Код, учебный корпус и веса модели закрыты. Для повторения эксперимента этих материалов недостаточно.</p>
+  <footer><span>© 2026 veless222 · CC BY-NC-ND 4.0 · Условия в LICENSE и NOTICE</span><span>04 / 04</span></footer>
+</article>
+</html>
