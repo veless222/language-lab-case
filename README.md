@@ -71,6 +71,6 @@
 
 ## Ссылки и лицензия
 
-[Кейс NORDCORE Agent](https://github.com/veless222/nordicore-agent-case) · [Project Atlas](https://github.com/veless222/project-atlas) · [Портфолио](https://veless222.github.io/) · [Профиль автора](https://github.com/veless222)
+[Кейс NORDCORE Agent](https://github.com/nordicore/nordicore-agent-case) · [Project Atlas](https://github.com/nordicore/project-atlas) · [Портфолио](https://veless222.github.io/) · [Профиль автора](https://github.com/veless222)
 
 © 2026 veless222. Текст, схема и PDF опубликованы на условиях **CC BY-NC-ND 4.0**. Для некоммерческого распространения без изменений сохраняйте указание авторства. Подробные условия приведены в [LICENSE](LICENSE) и [NOTICE](NOTICE).
